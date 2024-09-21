@@ -1,0 +1,1 @@
+Repository of all MTG Sets in CSV format for easy importing into various collection sites.
